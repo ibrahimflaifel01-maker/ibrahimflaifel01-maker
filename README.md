@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 مرحباً، أنا إبراهيم فليفل (Ibrahim Flaifel)
 
-<!--
-**ibrahimflaifel01-maker/ibrahimflaifel01-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**مطور ويب Full Stack | في رحلة تعلم وتطوير مكثفة (1000 ساعة)** 🚀
 
-Here are some ideas to get you started:
+أعمل حالياً على بناء أساس برمجي متين في تطوير الويب، مع التركيز التام على التطبيق العملي وبناء المشاريع. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 ما أعمل عليه حالياً:
+* 💻 أتممت دراسة أساسيات **HTML** وبناء الهيكلية السليمة (Semantic HTML).
+* 🎨 بدأت رحلتي في تعلم **CSS** (Flexbox, Grid, Responsive Design).
+* ⚙️ أقوم بتأسيس بيئة عمل احترافية باستخدام **Git & GitHub** و **VS Code**.
+* 📍 الموقع: عمّان، الأردن.
+
+### 🛠️ مشاريعي الحالية (قيد التطوير):
+1. **موقع شخصي (Portfolio):** تم إنجاز النسخة الهيكلية الأساسية (HTML).
+2. **متجر أنتيك:** تم بناء الواجهة الأولية (HTML).
+
+### ⚡ التقنيات والأدوات:
+`HTML5` | `CSS3 (Learning)` | `Git` | `GitHub` | `VS Code`
+
+---
+*"الالتزام بخطة واضحة وتطبيق عملي مستمر هو طريق الإتقان."*
