@@ -1,21 +1,39 @@
-# 👋 مرحباً، أنا إبراهيم فليفل (Ibrahim Flaifel)
+# 👋 Hi, I'm Ibrahim Flaifel
 
-**مطور ويب Full Stack | في رحلة تعلم وتطوير مكثفة (1000 ساعة)** 🚀
+## 🚀 Software Development Journey
 
-أعمل حالياً على بناء أساس برمجي متين في تطوير الويب، مع التركيز التام على التطبيق العملي وبناء المشاريع. 
+I'm currently building a strong foundation in software development, with a focus on **Full Stack Desktop Development**.
 
-### 🎯 ما أعمل عليه حالياً:
-* 💻 أتممت دراسة أساسيات **HTML** وبناء الهيكلية السليمة (Semantic HTML).
-* 🎨 بدأت رحلتي في تعلم **CSS** (Flexbox, Grid, Responsive Design).
-* ⚙️ أقوم بتأسيس بيئة عمل احترافية باستخدام **Git & GitHub** و **VS Code**.
-* 📍 الموقع: عمّان، الأردن.
+My goal is to master desktop application development and backend fundamentals first, then transition into **Full Stack Web Development**.
 
-### 🛠️ مشاريعي الحالية (قيد التطوير):
-1. **موقع شخصي (Portfolio):** تم إنجاز النسخة الهيكلية الأساسية (HTML).
-2. **متجر أنتيك:** تم بناء الواجهة الأولية (HTML).
+### 🎯 Currently Learning
 
-### ⚡ التقنيات والأدوات:
-`HTML5` | `CSS3 (Learning)` | `Git` | `GitHub` | `VS Code`
+- 💻 C++ Programming
+- 🧠 Problem Solving & Programming Fundamentals
+- ⚙️ Object-Oriented Programming (OOP)
+- 🧱 Building practical projects
+- 🔧 Git & GitHub
+
+### 🗺️ My Roadmap
+
+**Current Path:**
+
+`C++` → `OOP` → `Data Structures` → `C#` → `SQL` → `Desktop Applications` → `ASP.NET Core`
+
+**Next Step:**
+
+`HTML` → `CSS` → `JavaScript` → `TypeScript` → `React` → `Full Stack Web Development`
+
+### 🛠️ Technologies & Tools
+
+`C++` | `Git` | `GitHub` | `VS Code`
+
+### 📂 Projects
+
+I'm continuously applying what I learn by building practical projects and publishing them here on GitHub.
+
+📍 **Amman, Jordan**
 
 ---
-*"الالتزام بخطة واضحة وتطبيق عملي مستمر هو طريق الإتقان."*
+
+> Consistency, continuous learning, and practical application.
